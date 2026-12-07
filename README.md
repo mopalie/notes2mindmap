@@ -2,8 +2,6 @@
 
 A lightweight, zero-dependency Go CLI & library that turns Markdown or unstructured team notes into structured **Mind Map JSON** and **Mermaid `mindmap`** diagrams—with built-in support for **xAI Grok API** (and any OpenAI-compatible endpoint).
 
-Built as an open-source companion utility inspired by the knowledge-organization and mind-mapping workflow in [Team Brain](https://team.haohuoban.com).
-
 ## Features
 
 - **Zero external Go dependencies** (`go 1.22+` standard library only).
